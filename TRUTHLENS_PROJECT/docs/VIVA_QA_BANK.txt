@@ -1,0 +1,1095 @@
+TRUTHLENS - VIVA Q/A BANK (Copy Paste)
+=======================================================
+
+--- Set 1 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 2 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 3 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 4 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 5 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 6 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 7 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 8 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 9 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 10 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 11 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+
+--- Set 12 ---
+Q1. What is fake news?
+A1. Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(One-line) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+(3-lines) Fake news is misleading or false information presented as news, often designed to manipulate opinions.
+
+Q2. Why does fake news spread quickly?
+A2. It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(One-line) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+(3-lines) It spreads fast because it triggers emotions, people share quickly, and verification is slower than sharing.
+
+Q3. What is text classification?
+A3. Text classification is the task of assigning categories/labels to text using features and ML models.
+(One-line) Text classification is the task of assigning categories/labels to text using features and ML models.
+(3-lines) Text classification is the task of assigning categories/labels to text using features and ML models.
+
+Q4. What is TF-IDF and why is it used?
+A4. TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(One-line) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+(3-lines) TF-IDF converts text into numeric vectors using term importance across documents, reducing effect of common words.
+
+Q5. What is Logistic Regression in ML?
+A5. Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(One-line) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+(3-lines) Logistic Regression is a linear classifier that outputs probability for each class, good baseline for text data.
+
+Q6. What is probability and confidence score?
+A6. Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(One-line) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+(3-lines) Probability is model’s estimated likelihood; confidence is shown as percentage to help user interpret prediction.
+
+Q7. What is overfitting? How to reduce it?
+A7. Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(One-line) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+(3-lines) Overfitting happens when model memorizes training data; reduce using more data, regularization, and validation.
+
+Q8. What is train-test split and why?
+A8. Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(One-line) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+(3-lines) Train-test split evaluates generalization; training fits model, testing checks performance on unseen data.
+
+Q9. What is precision, recall and F1-score?
+A9. Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(One-line) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+(3-lines) Precision measures correctness of positive predictions; recall measures coverage of positives; F1 balances both.
+
+Q10. Why do we need an 'Uncertain' class?
+A10. Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(One-line) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+(3-lines) Uncertain is needed because ML is not always sure; low confidence should not be forced into real or fake.
+
+Q11. What is a risk guard or thresholding policy?
+A11. Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(One-line) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+(3-lines) Thresholding uses confidence cutoffs to downgrade low-confidence predictions to uncertain and raise risk flags.
+
+Q12. Why is database used in this project?
+A12. Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(One-line) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+(3-lines) Database stores users, predictions, confidence, feedback, and logs, enabling analytics and history tracking.
+
+Q13. What tables are in SQLite DB?
+A13. Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(One-line) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+(3-lines) Users, predictions, feedback, live_articles, and audit_logs tables store app data in a structured way.
+
+Q14. What is RSS feed ingestion?
+A14. RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(One-line) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+(3-lines) RSS ingestion fetches latest article titles automatically from news sources for live testing and demonstration.
+
+Q15. How dashboard analytics helps?
+A15. Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(One-line) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+(3-lines) Dashboard shows label distribution and model usage so you can present analytics and patterns in viva/report.
+
+Q16. How feedback loop improves model?
+A16. Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(One-line) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+(3-lines) Feedback provides ground truth signals; later we can retrain model using corrected labels for improvement.
+
+Q17. What are limitations of this approach?
+A17. Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(One-line) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+(3-lines) Limitations: dataset bias, sarcasm, new topics, multilingual text, and false confidence in some cases.
+
+Q18. What future improvements are possible?
+A18. Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(One-line) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+(3-lines) Future: transformer models, better datasets, multilingual support, source credibility scoring, cloud deployment.
+

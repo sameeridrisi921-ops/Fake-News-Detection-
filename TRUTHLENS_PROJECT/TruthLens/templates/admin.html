@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <div class="panel-head row-between">
+    <div><h2>Admin</h2><p class="muted">Live ingestion status</p></div>
+    <a class="btn btn-outline" href="{{ url_for('feed') }}">Back to feed</a>
+  </div>
+  <div class="card">
+    <h3>Live articles stored</h3>
+    <div class="big">{{ total }}</div>
+    <p class="muted">If this stays 0, your network may block RSS URLs.</p>
+  </div>
+</section>
+{% endblock %}

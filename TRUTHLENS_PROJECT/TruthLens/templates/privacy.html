@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <div class="panel-head">
+    <h2>Privacy</h2>
+    <p class="muted">Simple privacy note (local-only demo).</p>
+  </div>
+  <div class="box">
+    <p>This project runs locally. Data is stored in SQLite on your computer.</p>
+    <ul class="bullets">
+      <li>Stored: predictions, feedback, and user accounts (hashed passwords).</li>
+      <li>Not stored: any external tracking or third-party analytics.</li>
+      <li>You can delete the database file to remove all data.</li>
+    </ul>
+  </div>
+</section>
+{% endblock %}

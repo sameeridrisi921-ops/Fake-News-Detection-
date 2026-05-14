@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Home | TruthLens{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-left">
+    <div class="pill">AI • Fake News • Confidence</div>
+    <h1>AI-Powered <span class="accent">Fake News</span> Detection</h1>
+    <p>
+      Analyze news text as <b>Real</b>, <b>Fake</b>, or <b>Uncertain</b> with probability breakdown and confidence.
+      Built for a clean UI and reliable backend.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-rust btn-lg" href="{{ url_for('detect') }}">Get Started</a>
+      <a class="btn btn-ghost btn-lg" href="{{ url_for('learn_more') }}">Learn More</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="k">Real</div>
+        <div class="t">Verified-style output</div>
+      </div>
+      <div class="stat">
+        <div class="k">Fake</div>
+        <div class="t">Clickbait/risk patterns</div>
+      </div>
+      <div class="stat">
+        <div class="k">Uncertain</div>
+        <div class="t">Low-confidence caution</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img class="hero-img" src="{{ url_for('static', filename='img/hero.jpeg') }}" alt="hero">
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card">
+    
+    <h3>Confidence + Percentages</h3>
+    <p>Get Real/Fake/Uncertain probability split and a confidence score.</p>
+  </div>
+
+  <div class="card">
+    
+    <h3>Feedback Loop</h3>
+    <p>Give feedback on results. Store feedback for future improvements.</p>
+  </div>
+
+  <div class="card">
+    
+    <h3>Dashboard Analytics</h3>
+    <p>See your history + histogram chart of label counts.</p>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,20 @@
+{
+  "app": "TruthLens",
+  "created_at": "2026-02-17T15:48:55Z",
+  "thresholds": {
+    "uncertain_if_below": 70.0,
+    "risk_flag_if_below": 78.0
+  },
+  "models": {
+    "claim": {
+      "type": "tfidf+logreg"
+    },
+    "article": {
+      "type": "tfidf+logreg"
+    }
+  },
+  "notes": [
+    "If artifacts are missing, app runs in DEMO mode and marks low confidence as UNCERTAIN.",
+    "For full real-world training, place open datasets in data/raw and run builders + training scripts."
+  ]
+}

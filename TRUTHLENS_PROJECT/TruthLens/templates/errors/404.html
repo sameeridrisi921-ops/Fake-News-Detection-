@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}404 | TruthLens{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>404 Not Found</h2>
+  <p class="muted2">The page you requested does not exist.</p>
+  <a class="btn btn-rust" href="{{ url_for('index') }}">Go Home</a>
+</section>
+{% endblock %}

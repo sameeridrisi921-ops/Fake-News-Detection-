@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Detect | TruthLens{% endblock %}
+
+{% block content %}
+<section class="panel">
+  <h2>Detect News</h2>
+  <p class="muted2">Paste an article or claim. Select input type and run prediction.</p>
+
+  <form method="POST" class="form">
+    <label>Input Type</label>
+    <select class="input" name="input_type">
+      <option value="article">Article</option>
+      <option value="claim">Claim</option>
+    </select>
+
+    <label>Text</label>
+    <textarea class="input textarea" name="text" placeholder="Paste news content here..." required></textarea>
+
+    <button class="btn btn-rust btn-lg" type="submit">Detect</button>
+  </form>
+</section>
+{% endblock %}

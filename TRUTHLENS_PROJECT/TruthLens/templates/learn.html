@@ -1,0 +1,124 @@
+<!-- templates/learn.html -->
+{% extends "base.html" %}
+{% block title %}Learn | TruthLens{% endblock %}
+
+{% block content %}
+<section class="hero-slim card">
+  <div class="hero-left">
+    <h1>Learn: Fake News & Fact-Checking</h1>
+    <p class="lead">
+      This page teaches you how misinformation works and how you can verify content quickly.
+      Use it as your project’s “knowledge section” for viva + presentation.
+    </p>
+    <div class="badge-row">
+      <span class="pill"><span class="dot"></span>Practical</span>
+      <span class="pill"><span class="dot"></span>Easy steps</span>
+      <span class="pill"><span class="dot"></span>Examples</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="info-card">
+      <h3>Golden Rule</h3>
+      <p>
+        If something makes you react instantly (anger/fear/shock), pause.
+        Most viral misinformation is designed to bypass thinking.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="grid-2 gap">
+  <div class="card pad">
+    <h2>Types of misleading content</h2>
+    <ul class="list">
+      <li><b>False news:</b> completely incorrect information presented as news.</li>
+      <li><b>Misleading:</b> uses true facts but wrong conclusions or missing context.</li>
+      <li><b>Clickbait:</b> exaggerated headlines for attention and ad revenue.</li>
+      <li><b>Satire:</b> jokes misunderstood as real.</li>
+      <li><b>Imposter sources:</b> fake pages that look like real media.</li>
+      <li><b>Edited content:</b> cropped quotes, manipulated screenshots, partial videos.</li>
+    </ul>
+  </div>
+
+  <div class="card pad">
+    <h2>Common red flags</h2>
+    <div class="checklist">
+      <div class="check"><span class="check-dot"></span><div>Headline uses ALL CAPS or too many exclamation marks.</div></div>
+      <div class="check"><span class="check-dot"></span><div>“Share now”, “Forward to everyone”, urgency pressure.</div></div>
+      <div class="check"><span class="check-dot"></span><div>No author name, no date, no reliable references.</div></div>
+      <div class="check"><span class="check-dot"></span><div>Claims are extreme but evidence is weak or missing.</div></div>
+      <div class="check"><span class="check-dot"></span><div>Only one unknown website reporting big breaking news.</div></div>
+      <div class="check"><span class="check-dot"></span><div>Emotion-heavy words: “shocking”, “exposed”, “destroyed”.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="card pad gap-top">
+  <h2>Fast fact-check method (60–120 seconds)</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-no">1</div>
+      <div>
+        <div class="step-title">Identify the exact claim</div>
+        <div class="step-desc">One sentence: what is being said? Who did what? When? Where?</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-no">2</div>
+      <div>
+        <div class="step-title">Check source credibility</div>
+        <div class="step-desc">Look for author, about page, contact info, and history of accuracy.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-no">3</div>
+      <div>
+        <div class="step-title">Cross-verify</div>
+        <div class="step-desc">Search the claim and confirm with multiple reliable sources.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-no">4</div>
+      <div>
+        <div class="step-title">Check context and date</div>
+        <div class="step-desc">Old content reshared as new is a very common misinformation trick.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="hr" />
+
+  <h3>Examples (for your presentation)</h3>
+  <div class="grid-3 gap">
+    <div class="mini">
+      <h4>Example A: Misleading</h4>
+      <p>
+        A true event is posted with a wrong date to make it look like it happened today.
+        Result can become “Uncertain” if context is missing.
+      </p>
+    </div>
+    <div class="mini">
+      <h4>Example B: Clickbait</h4>
+      <p>
+        “You won’t believe what happened…” without details, heavy emotion + no sources.
+        Often classified as fake/misleading with lower credibility signals.
+      </p>
+    </div>
+    <div class="mini">
+      <h4>Example C: Satire</h4>
+      <p>
+        Satire is intentionally humorous but people forward it seriously.
+        Good systems must treat satire carefully → may show “Uncertain”.
+      </p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <div class="cta-title">Ready to practice?</div>
+      <div class="cta-sub">Use the detector and learn how confidence changes with content quality.</div>
+    </div>
+    <a class="btn btn-rust" href="{{ url_for('detect') }}">Open Detector</a>
+  </div>
+</section>
+{% endblock %}

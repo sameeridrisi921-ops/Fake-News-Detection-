@@ -1,0 +1,250 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="result-page">
+
+    <!-- Header Section -->
+    <div class="result-header">
+        <h1 class="result-main-title">Detection Result</h1>
+        <p class="result-subtitle">
+            AI Analysis of your news article with confidence & probability distribution
+        </p>
+    </div>
+
+    <!-- Result Card -->
+    <div class="result-container">
+
+        <!-- Prediction Badge -->
+        <div class="prediction-section">
+            <h2 class="prediction-label">
+                Prediction:
+                <span class="badge 
+                {% if result_label|lower == 'real' %}badge-real
+                {% elif result_label|lower == 'fake' %}badge-fake
+                {% else %}badge-uncertain{% endif %}">
+                    {{ result_label }}
+                </span>
+            </h2>
+
+            <p class="confidence-text">
+                Confidence:
+                <strong>
+                    {{ ((result.confidence if result.confidence is defined else result.get('confidence', 0)) * 100) | round(1) }}%
+                </strong>
+            </p>
+
+            <p class="model-used">
+                Model Used:
+                <span class="model-name">
+                    {{ result.model_used if result.model_used is defined else result.get('model_used', 'ML Ensemble Model') }}
+                </span>
+            </p>
+        </div>
+
+        <!-- Probability Distribution -->
+        <div class="probability-section">
+            <h3 class="section-title">Probability Distribution</h3>
+
+            <div class="probability-cards">
+
+                <!-- Real -->
+                <div class="prob-card real-card">
+                    <div class="prob-title">Real News</div>
+                    <div class="prob-value">
+                        {{ ((result.real_pct if result.real_pct is defined else result.get('real_pct', 0)) * 100) | round(2) }}%
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill real-fill"
+                             style="width: {{ ((result.real_pct if result.real_pct is defined else result.get('real_pct', 0)) * 100) | round(2) }}%;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fake -->
+                <div class="prob-card fake-card">
+                    <div class="prob-title">Fake News</div>
+                    <div class="prob-value">
+                        {{ ((result.fake_pct if result.fake_pct is defined else result.get('fake_pct', 0)) * 100) | round(2) }}%
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill fake-fill"
+                             style="width: {{ ((result.fake_pct if result.fake_pct is defined else result.get('fake_pct', 0)) * 100) | round(2) }}%;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Uncertain -->
+                <div class="prob-card uncertain-card">
+                    <div class="prob-title">Uncertain</div>
+                    <div class="prob-value">
+                        {{ ((result.uncertain_pct if result.uncertain_pct is defined else result.get('uncertain_pct', 0)) * 100) | round(2) }}%
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill uncertain-fill"
+                             style="width: {{ ((result.uncertain_pct if result.uncertain_pct is defined else result.get('uncertain_pct', 0)) * 100) | round(2) }}%;">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Article Summary -->
+        <div class="article-section">
+            <h3 class="section-title">Analyzed Content</h3>
+            <div class="article-box">
+                <p>
+                    {{ article_text if article_text is defined else "Article content processed successfully." }}
+                </p>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="result-actions">
+            <a href="/detect" class="btn btn-primary">Analyze Another News</a>
+            <a href="/dashboard" class="btn btn-secondary">Go to Dashboard</a>
+            <a href="/" class="btn btn-outline">Back to Home</a>
+        </div>
+
+    </div>
+</div>
+
+<style>
+.result-page {
+    padding: 40px;
+    background: #f5f9ff;
+    min-height: 100vh;
+}
+
+.result-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.result-main-title {
+    font-size: 36px;
+    color: #0b2a4a;
+    font-weight: 700;
+}
+
+.result-subtitle {
+    color: #333;
+    font-size: 16px;
+}
+
+.result-container {
+    background: white;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.prediction-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.badge {
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.badge-real {
+    background: #2ecc71;
+    color: black;
+}
+
+.badge-fake {
+    background: #e74c3c;
+    color: black;
+}
+
+.badge-uncertain {
+    background: #f39c12;
+    color: black;
+}
+
+.probability-cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.prob-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    border: 2px solid #e0e6ef;
+}
+
+.prob-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0b2a4a;
+}
+
+.prob-value {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: black;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #e5eaf3;
+    border-radius: 10px;
+}
+
+.progress-fill {
+    height: 10px;
+    border-radius: 10px;
+}
+
+.real-fill { background: #2ecc71; }
+.fake-fill { background: #e74c3c; }
+.uncertain-fill { background: #f39c12; }
+
+.article-box {
+    background: #f0f6ff;
+    padding: 20px;
+    border-radius: 12px;
+    color: black;
+}
+
+.result-actions {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #ff7a18;
+    color: black;
+}
+
+.btn-secondary {
+    background: #0b2a4a;
+    color: white;
+}
+
+.btn-outline {
+    border: 2px solid #0b2a4a;
+    color: #0b2a4a;
+}
+</style>
+
+{% endblock %}

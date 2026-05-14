@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Login | TruthLens{% endblock %}
+
+{% block content %}
+<section class="auth">
+  <div class="auth-card">
+    <h2>Login</h2>
+    <p class="muted2">Enter your email and password to access dashboard.</p>
+
+    <form method="POST" class="form">
+      <label>Email</label>
+      <input class="input" type="email" name="email" required>
+
+      <label>Password</label>
+      <input class="input" id="loginPass" type="password" name="password" required minlength="6">
+
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:6px;">
+        <label style="display:flex;gap:10px;align-items:center;">
+          <input type="checkbox" id="toggleLoginPass">
+          <span class="muted2">Show Password</span>
+        </label>
+
+        <label style="display:flex;gap:10px;align-items:center;">
+          <input type="checkbox" name="remember">
+          <span class="muted2">Remember Me</span>
+        </label>
+      </div>
+
+      <button class="btn btn-rust btn-lg w100" type="submit">Login</button>
+    </form>
+
+    <div class="auth-footer">
+      <span>New user?</span>
+      <a href="{{ url_for('register') }}">Create account</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const tl = document.getElementById("toggleLoginPass");
+  const lp = document.getElementById("loginPass");
+  if(tl && lp){
+    tl.addEventListener("change", () => {
+      lp.type = tl.checked ? "text" : "password";
+    });
+  }
+</script>
+{% endblock %}

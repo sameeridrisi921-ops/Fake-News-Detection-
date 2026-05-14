@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}500 | TruthLens{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>500 Server Error</h2>
+  <p class="muted2">Something went wrong. Try again.</p>
+  <a class="btn btn-rust" href="{{ url_for('index') }}">Go Home</a>
+</section>
+{% endblock %}

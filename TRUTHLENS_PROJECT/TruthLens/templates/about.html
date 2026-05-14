@@ -1,0 +1,121 @@
+<!-- templates/about.html -->
+{% extends "base.html" %}
+{% block title %}About | TruthLens{% endblock %}
+
+{% block content %}
+<section class="hero-slim card">
+  <div class="hero-left">
+    <h1>About TruthLens</h1>
+    <p class="lead">
+      TruthLens is a practical project that helps users check the credibility of news articles and short claims
+      using AI-assisted text analysis. It doesn’t “replace” human fact-checking — it helps you decide what to trust,
+      what to verify, and what to pause before sharing.
+    </p>
+
+    <div class="badge-row">
+      <span class="pill"><span class="dot"></span>Real / Fake / Uncertain</span>
+      <span class="pill"><span class="dot"></span>Confidence Score</span>
+      <span class="pill"><span class="dot"></span>Explainable Signals</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="info-card">
+      <h3>Why this matters</h3>
+      <ul class="list">
+        <li>Misinformation spreads fast through forwarded posts and sensational headlines.</li>
+        <li>Some content is not fully fake — it is misleading, out of context, or incomplete.</li>
+        <li>People often share without reading beyond the headline.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="grid-2 gap">
+  <div class="card pad">
+    <h2>What TruthLens does</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-no">1</div>
+        <div>
+          <div class="step-title">You paste text</div>
+          <div class="step-desc">Either a full news article or a short claim.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no">2</div>
+        <div>
+          <div class="step-title">AI checks patterns</div>
+          <div class="step-desc">
+            Language signals, clickbait intensity, exaggeration cues, and known misinformation style indicators.
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no">3</div>
+        <div>
+          <div class="step-title">You get a verdict</div>
+          <div class="step-desc">
+            Result as Real / Fake / Uncertain with confidence and percentage split.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <b>Important:</b> “Uncertain” means the model is not confident enough to label Real/Fake.
+      In real fact-checking, uncertain content is the most dangerous to share without verification.
+    </div>
+  </div>
+
+  <div class="card pad">
+    
+    <h2>Best use-cases</h2>
+    <ul class="list">
+      <li>Checking forwarded WhatsApp/Telegram claims before sharing.</li>
+      <li>Scanning suspicious headlines or viral posts.</li>
+      <li>Helping students learn misinformation indicators.</li>
+      <li>Building a credibility workflow for college demos.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="card pad gap-top">
+  <h2>How to fact-check like a pro (quick guide)</h2>
+
+  <div class="grid-3 gap">
+    <div class="mini">
+      <h4>1) Read beyond the headline</h4>
+      <p>Many misleading posts have true-sounding headlines but incorrect details inside the article.</p>
+    </div>
+    <div class="mini">
+      <h4>2) Check date & context</h4>
+      <p>Old events are often reshared as “breaking news”. Always confirm time, place, and current relevance.</p>
+    </div>
+    <div class="mini">
+      <h4>3) Verify primary sources</h4>
+      <p>Prefer official statements, documents, and trusted reporting over screenshots and forwarded messages.</p>
+    </div>
+    <div class="mini">
+      <h4>4) Watch for emotional language</h4>
+      <p>If the post is trying to trigger fear/anger fast, it’s a red flag. Viral misinformation uses emotion.</p>
+    </div>
+    <div class="mini">
+      <h4>5) Compare multiple outlets</h4>
+      <p>One unknown site reporting something huge is suspicious. Confirm with multiple credible sources.</p>
+    </div>
+    <div class="mini">
+      <h4>6) Reverse-check names & quotes</h4>
+      <p>Misinfo often uses fake quotes, wrong attributions, or edited statements.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <div class="cta-title">Try it now</div>
+      <div class="cta-sub">Paste a claim or article and see the confidence score.</div>
+    </div>
+    <a class="btn btn-rust" href="{{ url_for('detect') }}">Go to Detector</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="page-wrap">
+  <!-- Header -->
+  <div class="dash-head cardx">
+    <div class="dash-head-left">
+      <h2 class="dash-title">Welcome, <span class="name">{{ user['name'] }}</span> 👋</h2>
+<p class="dash-sub">
+  Email: <b>{{ user['email'] }}</b> &nbsp;|&nbsp;
+  Phone: <b>{{ user['phone'] if user['phone'] else '—' }}</b>
+</p>
+<p class="dash-sub">
+  Your TruthLens dashboard shows your recent detections, confidence and insights.
+</p>
+    </div>
+
+    <div class="dash-head-right">
+      <a class="btn btn-rust" href="{{ url_for('detect') }}">New Detection</a>
+      <a class="btn btn-outline-dark" href="{{ url_for('learn_more') }}">Learn More</a>
+    </div>
+  </div>
+
+  <!-- Stats Row -->
+  <div class="stats-grid">
+    <div class="statx cardx">
+      <div class="stat-k">{{ stats.total }}</div>
+      <div class="stat-t">Total Checks</div>
+    </div>
+    <div class="statx cardx">
+      <div class="stat-k">{{ stats.real }}</div>
+      <div class="stat-t">Real</div>
+    </div>
+    <div class="statx cardx">
+      <div class="stat-k">{{ stats.fake }}</div>
+      <div class="stat-t">Fake</div>
+    </div>
+    <div class="statx cardx">
+      <div class="stat-k">{{ stats.uncertain }}</div>
+      <div class="stat-t">Uncertain</div>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="charts-grid">
+    <div class="cardx pad chart-card">
+      <div class="card-head">
+        <h4 class="card-title">Label Distribution</h4>
+        <p class="card-sub">Real vs Fake vs Uncertain (based on your history)</p>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="labelChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="cardx pad chart-card">
+      <div class="card-head">
+        <h4 class="card-title">Claim vs Article Histogram</h4>
+        <p class="card-sub">How many inputs were “claim” vs “article”</p>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="typeChart" height="200"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Predictions -->
+  <div class="cardx pad">
+    <div class="card-head">
+      <h4 class="card-title">Recent Predictions</h4>
+      <p class="card-sub">Click “View” to open stored result</p>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-bordered align-middle mb-0">
+        <thead>
+          <tr>
+            <th style="width:160px;">Date</th>
+            <th style="width:110px;">Type</th>
+            <th style="width:140px;">Label</th>
+            <th style="width:120px;">Confidence</th>
+            <th>Text (preview)</th>
+            <th style="width:100px;">Action</th>
+          </tr>
+        </thead>
+        <tbody id="predRows">
+          {% if predictions and predictions|length > 0 %}
+            {% for p in predictions %}
+            <tr class="pred-row"
+                data-label="{{ p['label'] }}"
+                data-input-type="{{ p['input_type'] if p['input_type'] else 'article' }}">
+              <td>{{ p['created_at'] }}</td>
+
+              <td>
+                <span class="pillx">
+                  {{ (p['input_type'] if p['input_type'] else 'article')|capitalize }}
+                </span>
+              </td>
+
+              <td>
+                {% if p['label'] == 'Real' %}
+                  <span class="badge badge-ok">Real</span>
+                {% elif p['label'] == 'Fake' %}
+                  <span class="badge badge-bad">Fake</span>
+                {% else %}
+                  <span class="badge badge-warn">Uncertain</span>
+                {% endif %}
+              </td>
+
+              <td>{{ (p['confidence']*100)|round(1) }}%</td>
+
+              <td class="text-muted">
+                {{ p['input_text'][:120] }}{% if p['input_text']|length > 120 %}...{% endif %}
+              </td>
+
+              <td>
+                <a class="btn btn-sm btn-outline-dark" href="{{ url_for('history_item', pred_id=p['id']) }}">
+                  View
+                </a>
+              </td>
+            </tr>
+            {% endfor %}
+          {% else %}
+            <tr>
+              <td colspan="6" class="text-center text-muted py-4">
+                No predictions yet. Click <b>New Detection</b> to start.
+              </td>
+            </tr>
+          {% endif %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+{% endblock %}
